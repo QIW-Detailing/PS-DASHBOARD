@@ -24,7 +24,7 @@
   // Paths
   const APP_URLS = {
     manual: 'manual-request/index.html',
-    dims: 'field-dims/index.html'
+    dims: 'field-dims/index.html?v=20261208_v11'
   };
 
   /**

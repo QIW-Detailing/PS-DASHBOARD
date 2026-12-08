@@ -575,7 +575,7 @@ function buildTextSummary(jobName, category, shipDate, notes) {
     fileListStr = '  (No files attached)';
   }
 
-  return `QIW - FIELD DIMENSION DISPATCHER
+  return `Field Dims: ${jobName} - ${category}
 =====================================================
 Job Name            : ${jobName}
 Scope Item          : ${category}
